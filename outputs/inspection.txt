@@ -1,0 +1,8 @@
+---Dataframe---
+Shape of the dataframe: (8807, 12)
+Number of rows: 8807
+Number of columns: 12
+---Dataframe---
+Shape of the dataframe: (8807, 12)
+Number of rows: 8807
+Number of columns: 12
